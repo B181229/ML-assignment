@@ -6,10 +6,9 @@ Two Jupyter notebooks, one developed with ChatGPT and one with Claude, that trai
 
 | File | Description |
 |---|---|
-| `25036788_chatgpt.ipynb` | ChatGPT-built classifier pipeline |
-| `25036788_claude.ipynb` | Claude-built classifier pipeline |
-| `MLNN_assignment_data_2026A.xlsx` | The dataset |
-| `requirements.txt` | Python dependencies |
+| `Sukesh_25036788_chatgpt_code.ipynb` | ChatGPT-built classifier pipeline |
+| `Sukesh_25036788_claude_code.ipynb` | Claude-built classifier pipeline |
+
 
 ## What the code does
 
